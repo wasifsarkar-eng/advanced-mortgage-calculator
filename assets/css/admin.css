@@ -1,0 +1,47 @@
+.amc-admin-wrap .nav-tab-wrapper {
+  margin-bottom: 20px;
+}
+
+.amc-settings-form .form-table th {
+  width: 260px;
+}
+
+.amc-field {
+  max-width: 760px;
+}
+
+.amc-field .description {
+  margin-top: 8px;
+}
+
+.amc-formula-tools {
+  margin-top: 10px;
+}
+
+.amc-formula-preview {
+  margin-top: 12px;
+  padding: 12px;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+.amc-formula-preview.is-error {
+  border-color: #dc2626;
+  color: #991b1b;
+  background: #fef2f2;
+}
+
+.amc-import-export-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.amc-panel {
+  background: #fff;
+  border: 1px solid #dcdcde;
+  border-radius: 10px;
+  padding: 20px;
+}
